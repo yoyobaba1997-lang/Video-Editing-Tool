@@ -1,0 +1,107 @@
+{
+  "name": "Video-Editing-Tool",
+  "owner": "yoyobaba1997-lang",
+  "repos": [
+    {
+      "name": "remotion-skills",
+      "path": "repos/remotion-skills",
+      "fork": "https://github.com/yoyobaba1997-lang/remotion-skills",
+      "upstream": "https://github.com/remotion-dev/skills",
+      "branch": "main",
+      "status": "newly_forked",
+      "tools": [
+        {
+          "title": "Remotion",
+          "description": "Makes videos with React code",
+          "skill_path": "repos/remotion-skills/skills"
+        },
+        {
+          "title": "Remotion Captions",
+          "description": "Adds animated captions to videos",
+          "skill_path": "repos/remotion-skills/skills/remotion-captions"
+        },
+        {
+          "title": "Remotion Maps",
+          "description": "Animates routes and map explainers",
+          "skill_path": "repos/remotion-skills/skills/remotion-maps"
+        }
+      ]
+    },
+    {
+      "name": "ffmpeg-skill",
+      "path": "repos/ffmpeg-skill",
+      "fork": "https://github.com/yoyobaba1997-lang/ffmpeg-skill",
+      "upstream": "https://github.com/kajisho5/ffmpeg-skill",
+      "branch": "main",
+      "status": "newly_forked",
+      "tools": [
+        {
+          "title": "FFmpeg",
+          "description": "Cuts, captions and exports for Reels/Shorts",
+          "skill_path": "repos/ffmpeg-skill"
+        }
+      ]
+    },
+    {
+      "name": "anthropic-skills",
+      "path": "repos/anthropic-skills",
+      "fork": "https://github.com/yoyobaba1997-lang/anthropic-skills",
+      "upstream": "https://github.com/anthropics/skills",
+      "branch": "main",
+      "status": "newly_forked",
+      "tools": [
+        {
+          "title": "Slack GIF Creator",
+          "description": "Makes small, optimized animated GIFs",
+          "skill_path": "repos/anthropic-skills/skills/slack-gif-creator"
+        }
+      ]
+    },
+    {
+      "name": "hyperframes",
+      "path": "repos/hyperframes",
+      "fork": "https://github.com/yoyobaba1997-lang/hyperframes",
+      "upstream": "https://github.com/heygen-com/hyperframes",
+      "branch": "main",
+      "status": "existing_fork",
+      "tools": [
+        {
+          "title": "HyperFrames",
+          "description": "Turns HTML into motion graphics and MP4",
+          "skill_path": "repos/hyperframes"
+        }
+      ]
+    },
+    {
+      "name": "video-use",
+      "path": "repos/video-use",
+      "fork": "https://github.com/yoyobaba1997-lang/video-use",
+      "upstream": "https://github.com/browser-use/video-use",
+      "branch": "main",
+      "status": "newly_forked",
+      "tools": [
+        {
+          "title": "video-use",
+          "description": "Edits video by editing its transcript",
+          "skill_path": "repos/video-use"
+        }
+      ]
+    },
+    {
+      "name": "OpenMontage",
+      "path": "repos/OpenMontage",
+      "fork": "https://github.com/yoyobaba1997-lang/OpenMontage",
+      "upstream": "https://github.com/OpenMontageInc/OpenMontage",
+      "formerly": "calesthio/OpenMontage",
+      "branch": "main",
+      "status": "existing_fork",
+      "tools": [
+        {
+          "title": "Video Edit",
+          "description": "Trims, resizes, overlays and compresses",
+          "skill_path": "repos/OpenMontage"
+        }
+      ]
+    }
+  ]
+}

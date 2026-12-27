@@ -1,0 +1,24 @@
+[submodule "repos/remotion-skills"]
+	path = repos/remotion-skills
+	url = https://github.com/yoyobaba1997-lang/remotion-skills.git
+	branch = main
+[submodule "repos/ffmpeg-skill"]
+	path = repos/ffmpeg-skill
+	url = https://github.com/yoyobaba1997-lang/ffmpeg-skill.git
+	branch = main
+[submodule "repos/anthropic-skills"]
+	path = repos/anthropic-skills
+	url = https://github.com/yoyobaba1997-lang/anthropic-skills.git
+	branch = main
+[submodule "repos/hyperframes"]
+	path = repos/hyperframes
+	url = https://github.com/yoyobaba1997-lang/hyperframes.git
+	branch = main
+[submodule "repos/video-use"]
+	path = repos/video-use
+	url = https://github.com/yoyobaba1997-lang/video-use.git
+	branch = main
+[submodule "repos/OpenMontage"]
+	path = repos/OpenMontage
+	url = https://github.com/yoyobaba1997-lang/OpenMontage.git
+	branch = main
